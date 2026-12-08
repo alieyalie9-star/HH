@@ -1,0 +1,22 @@
+*.iml
+.gradle/
+/local.properties
+/.idea/
+.DS_Store
+/build
+/captures
+.externalNativeBuild
+.cxx
+app/build/
+app/release/
+app/debug/
+*.apk
+*.aab
+*.keystore
+!debug.keystore
+
+# Kotlin compiler logs
+.kotlin/
+
+# Keep the prebuilt debug APK deliverable
+!dist/*.apk
